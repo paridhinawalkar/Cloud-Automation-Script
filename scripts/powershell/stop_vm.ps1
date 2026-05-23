@@ -1,0 +1,1 @@
+Write-Output "Stopping Azure VM..."

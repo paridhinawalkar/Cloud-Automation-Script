@@ -1,0 +1,12 @@
+INFO:botocore.credentials:Found credentials in shared credentials file: ~/.aws/credentials
+ERROR:root:Error: An error occurred (InvalidAMIID.NotFound) when calling the RunInstances operation: The image id '[ami-12345678]' does not exist
+INFO:botocore.credentials:Found credentials in shared credentials file: ~/.aws/credentials
+ERROR:root:Error: An error occurred (InvalidParameterCombination) when calling the RunInstances operation: The specified instance type is not eligible for Free Tier. For a list of Free Tier instance types, run 'describe-instance-types' with the filter 'free-tier-eligible=true'.
+INFO:botocore.credentials:Found credentials in shared credentials file: ~/.aws/credentials
+INFO:root:EC2 instance created successfully
+INFO:botocore.credentials:Found credentials in shared credentials file: ~/.aws/credentials
+INFO:root:EC2 instance created successfully
+INFO:botocore.credentials:Found credentials in shared credentials file: ~/.aws/credentials
+ERROR:root:An error occurred (InvalidAMIID.NotFound) when calling the RunInstances operation: The image id '[ami-0d5e7e27578d32e47]' does not exist
+INFO:botocore.credentials:Found credentials in shared credentials file: ~/.aws/credentials
+ERROR:root:An error occurred (InvalidAMIID.NotFound) when calling the RunInstances operation: The image id '[ami-0d5e7e27578d32e47]' does not exist
